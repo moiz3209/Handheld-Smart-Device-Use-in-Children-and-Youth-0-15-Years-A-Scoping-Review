@@ -1,0 +1,23 @@
+item_number,section,topic,prisma_scr_item,status,reported_location,notes
+1,Title,Title,Identify the report as a scoping review.,Complete,Title / protocol/scoping_review_protocol.md,
+2,Abstract,Structured summary,Provide a structured summary including background/objectives/eligibility/sources/charting/results/conclusions.,Pending,manuscript/,Fill at manuscript drafting
+3,Introduction,Rationale,Describe the rationale for the review in the context of what is already known.,Complete,protocol/scoping_review_protocol.md,
+4,Introduction,Objectives,Provide an explicit statement of the questions and objectives being addressed with reference to PCC.,Complete,protocol/scoping_review_protocol.md,
+5,Methods,Protocol and registration,Indicate whether a review protocol exists and where it can be accessed (OSF registration).,Complete,protocol/osf_registration_fields.md,OSF Draft 6b168173bf256c051bc916ae
+6,Methods,Eligibility criteria,Specify characteristics of the sources of evidence used as eligibility criteria and provide rationale.,Complete,protocol/eligibility_gates_and_codes.md,
+7,Methods,Information sources,Describe all information sources in the search and date last searched.,Complete,searches/search_log_summary.csv,Searched 2026-12-04
+8,Methods,Search,Present the full electronic search strategy for at least 1 database.,Complete,searches/search logs/search_log.csv,All 4 DB strategies archived
+9,Methods,Selection of sources of evidence,State the process for selecting sources of evidence across screening and eligibility.,In_Progress,screening/,Pilot completed; TiAb & FT in progress
+10,Methods,Data charting process,Describe methods of charting data from included sources and piloting/calibration.,Pending,data/data_charting_extraction.csv,Template ready
+11,Methods,Data items,List and define all variables for which data were sought.,Complete,protocol/osf_registration_fields.md,
+12,Methods,Critical appraisal of individual sources of evidence,If done provide rationale and describe methods; if not done state so.,Complete,protocol/scoping_review_protocol.md,Formal RoB not planned per JBI/PRISMA-ScR
+13,Methods,Synthesis of results,Describe methods of handling and summarizing charted data.,Complete,protocol/scoping_review_protocol.md,
+14,Results,Selection of sources of evidence,Give numbers of sources screened/assessed/included with reasons for exclusions (flow diagram).,In_Progress,figures/prisma_scr_flow_diagram.png,Auto-generated from live CSVs
+15,Results,Characteristics of sources of evidence,For each included source present characteristics for which data were charted.,Pending,data/data_charting_extraction.csv,
+16,Results,Critical appraisal within sources of evidence,If done present data on critical appraisal.,Not_Applicable,N/A,Not performed per protocol
+17,Results,Results of individual sources of evidence,For each included source present relevant data charted.,Pending,data/data_charting_extraction.csv,
+18,Results,Synthesis of results,Summarize and/or present charting results as they relate to review questions.,Pending,figures/evidence_gap_map.png,
+19,Discussion,Summary of evidence,Summarize main results and link to review questions/objectives.,Pending,manuscript/,
+20,Discussion,Limitations,Discuss limitations of the scoping review process.,Pending,manuscript/,
+21,Discussion,Conclusions,Provide a general interpretation of results with respect to review questions and next steps.,Pending,manuscript/,
+22,Funding,Funding,Describe sources of funding for the included sources and for the scoping review.,Complete,protocol/osf_registration_fields.md,No external funding

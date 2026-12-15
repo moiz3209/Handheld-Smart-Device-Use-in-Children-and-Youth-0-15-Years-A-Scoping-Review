@@ -1,0 +1,6 @@
+Database,Platform,Search_Date,Total_Raw,Export_Format,Export_Filename,Status
+PubMed / MEDLINE,NLM (PubMed),2026-12-04,965,PubMed (.txt/.ris),PubMed_04Dec2026.ris,Completed
+Cochrane CENTRAL,Wiley (Cochrane Library Issue 11 2026),2026-12-04,682,RIS,Cochrane_CENTRAL_04Dec2026.ris,Completed
+ERIC,eric.ed.gov,2026-12-04,208,NBIB/RIS,ERIC_04Dec2026.ris,Completed
+The Lens,lens.org (Scholarly Works),2026-12-04,5059,RIS,Lens_04Dec2026.ris,Completed
+Total_Raw,All 4 Databases,2026-12-04,6914,Combined Rayyan Import,deduplicated_5976_2026-12-13.csv,Completed

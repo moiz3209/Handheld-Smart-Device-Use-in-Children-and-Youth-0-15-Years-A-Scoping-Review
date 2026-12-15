@@ -1,0 +1,39 @@
+{
+  "timestamp_utc": "2026-12-15T10:29:16Z",
+  "status": "PASS",
+  "error_count": 0,
+  "warning_count": 0,
+  "errors": [],
+  "warnings": [],
+  "checks": {
+    "baseline_uniqueness": {
+      "status": "PASS",
+      "file": "screening/Baseline/deduplicated_5976_2026-12-13.csv",
+      "rows": 5976,
+      "unique_keys": 5976
+    },
+    "approved_exclusion_codes": {
+      "count": 10,
+      "codes": [
+        "Excl_Comparator_HighVsLow",
+        "Excl_Device_NonHandheld",
+        "Excl_Duplicate",
+        "Excl_FullText_Unavailable",
+        "Excl_Language_NonEnglish",
+        "Excl_No_Empirical_Outcome",
+        "Excl_Pop_Age",
+        "Excl_Pop_Clinical",
+        "Excl_PubType_Design",
+        "Excl_SampleSize_Under30"
+      ]
+    },
+    "fulltext_log": {
+      "status": "PASS",
+      "rows": 0
+    },
+    "data_charting": {
+      "status": "PASS",
+      "rows": 0
+    }
+  }
+}

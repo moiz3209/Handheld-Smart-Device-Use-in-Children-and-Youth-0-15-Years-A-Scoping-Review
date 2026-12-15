@@ -1,0 +1,16 @@
+Stage: Pilot Calibration
+Source File: screening/Pilot/pilot_raw_unblinded_2026-12-14.csv
+Generated At: 2026-12-15 15:59:15
+Total Records in Export: 50
+Dual-Screened Records: 50
+Pending / Single-Reviewer Records: 0
+Exact 3-Class Agreements: 44 / 50 (88.00%)
+Unweighted Cohen's Kappa (3-class): 0.2063 (95% CI: -0.2001 to 0.6128, SE=0.2074) [Fair (0.21–0.40)]
+Binary Advance (Include/Maybe) vs Exclude Agreement: 88.00% | Kappa=0.1848 (95% CI: -0.2334 to 0.6030)
+Conflicts / Maybe Items Extracted: 6 (Resolved in CSV: 0, Open: 6)
+
+3x3 Confusion Matrix (Rows = Moiz [Rev1], Cols = Ibrahim [Rev2]):
+               Included   Excluded      Maybe
+Included              1          0          0
+Excluded              2         43          1
+Maybe                 0          3          0

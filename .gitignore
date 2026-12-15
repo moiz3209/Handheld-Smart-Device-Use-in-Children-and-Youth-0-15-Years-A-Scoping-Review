@@ -1,0 +1,19 @@
+# Drop-zone inbox (keep folder tracked, ignore temporary exports)
+_DROP_HERE/*
+!_DROP_HERE/.gitkeep
+
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Office & temporary lock files
+~$*
+*.tmp
+*.crdownload
+*.part
+
+# Local watcher logs & runtime lockfiles
+scripts/watcher.log
+scripts/*.lock

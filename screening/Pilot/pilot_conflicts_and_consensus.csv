@@ -1,0 +1,7 @@
+record_id,title,year,rev1_decision,rev2_decision,rev1_reasons_labels,rev2_reasons_labels,consensus_decision,final_exclusion_code,resolution_note
+rayyan-822706919,A prospective longitudinal study of mobile touch screen device use and musculoskeletal symptoms and visual health in adolescents,2020,Maybe,Excluded,,Notes: Excl_Pop_Age: Exclusively,,,
+rayyan-822707369,PARENTAL KNOWLEDGE AND PRACTICES REGARDING SCREEN TIME AND ITS PERCEIVED IMPACT ON CHILD BEHAVIOR IN THE MALDIVES: A CROSS-SECTIONAL STUDY,2026,Excluded,Included,Rayyan-Excl: Excl_PubType_Design,Labels: Age_6-10; Age_11-15; S1_Observational,,,
+rayyan-822707650,0951 Sleep Practices in Second Through Fourth Grade Students in a Rural Elementary School,2026,Excluded,Included,Rayyan-Excl: Excl_PubType_Design,Labels: Age_6-10; S1_Observational,,,
+rayyan-822708207,The longitudinal association between early-life screen viewing and abdominal adiposity-findings from a multiethnic birth cohort study.,2021,Maybe,Excluded,,Notes: Excl_No_Empirical_Outcome,,,
+rayyan-822709712,Screen time and smartphone multitasking: the emerging risk factors for mental health in children and adolescents,2023,Maybe,Excluded,,Notes: Excl_Comparator_HighVsLow,,,
+rayyan-822709983,Mobile Devices and Parenting [Extended Abstract],2018,Excluded,Maybe,Rayyan-Excl: Excl_PubType_Design,Labels: Age_6-10; S1_Observational,,,

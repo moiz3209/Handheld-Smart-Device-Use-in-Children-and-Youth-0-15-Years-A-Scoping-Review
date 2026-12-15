@@ -1,0 +1,2 @@
+timestamp_utc,source_path,destination_path,classification,row_count,action,notes
+2026-12-15T00:00:00Z,old_onedrive_root/2026-12-14_14-56-18/,NONE,empty_loose_export_dir,0,removed_during_migration,Inspected old OneDrive copy; folder contained 0 files and was excluded from clean clone.

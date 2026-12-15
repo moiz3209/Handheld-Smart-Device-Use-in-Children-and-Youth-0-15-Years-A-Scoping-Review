@@ -1,0 +1,7 @@
+item_id,domain,requirement,status,evidence_location,notes
+trAIce-1,Scope & Governance,Explicitly declare whether AI/automation was used in screening/extraction/synthesis.,Complete,protocol/osf_registration_fields.md,Zero AI/LLM screening or extraction
+trAIce-2,Human-in-the-Loop,Confirm 100% of title/abstract and full-text eligibility decisions were made by human reviewers.,Complete,screening/Pilot/pilot_raw_unblinded_2026-12-14.csv,Dual blinded human screening in Rayyan
+trAIce-3,No Automated Voting/Ranking,Confirm no AI classifier/embedding/rule predicts or scores inclusion/exclusion.,Complete,scripts/,Scripts perform deterministic file routing/kappa/validation/plotting only
+trAIce-4,Human Data Charting,Confirm 100% of data charting and verification against PDFs is performed by human extractors.,Complete,data/data_charting_extraction.csv,Requires extractor_initials and verified_by
+trAIce-5,Tool Disclosure,Document non-decision software tools used for workflow/visualization/editing.,Complete,README.md,Rayyan + deterministic Python pipeline disclosed
+trAIce-6,Auditability,Archive raw exports and deterministic scripts for full reproducibility.,Complete,data/file_routing_audit.csv,All routing and validation logged
