@@ -134,7 +134,7 @@ def _pull_now(logger: logging.Logger) -> None:
     res = run_git(["pull", "--rebase", "--autostash"])
     if res.returncode == 0:
         out = res.stdout.strip()
-        if out and "Already up to date" not in out:
+        if out and "Already up to date" not in out and "is up to date" not in out:
             logger.info("Pulled remote updates: %s", out)
             subprocess.run(
                 [sys.executable, str(REPO_ROOT / "scripts" / "03_build_outputs.py")],
