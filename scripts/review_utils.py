@@ -227,8 +227,8 @@ def run_git(
     cmd.extend(args)
 
     env = os.environ.copy()
-    env.setdefault("GIT_TERMINAL_PROMPT", "0")
-    env.setdefault("GCM_INTERACTIVE", "never")
+    if env.get("GIT_TERMINAL_PROMPT") is None:
+        env["GIT_TERMINAL_PROMPT"] = "0"
 
     creationflags = getattr(subprocess, "CREATE_NO_WINDOW", 0)
     return subprocess.run(

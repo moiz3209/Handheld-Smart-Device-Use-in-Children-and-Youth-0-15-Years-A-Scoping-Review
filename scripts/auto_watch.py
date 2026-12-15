@@ -114,9 +114,13 @@ class DebouncedHandler(FileSystemEventHandler):
     def _trigger_run_all(self) -> None:
         self._suppress_until = time.time() + 15.0
         self.logger.info("Change detected; executing run_all.py...")
+        env = os.environ.copy()
+        env["GIT_TERMINAL_PROMPT"] = "0"
+        env["GCM_INTERACTIVE"] = "never"
         res = subprocess.run(
             [sys.executable, str(REPO_ROOT / "scripts" / "run_all.py")],
             cwd=str(REPO_ROOT),
+            env=env,
             creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
         )
         self._suppress_until = time.time() + 3.0
@@ -142,6 +146,8 @@ def _pull_now(logger: logging.Logger) -> None:
 
 
 def main() -> int:
+    os.environ.setdefault("GIT_TERMINAL_PROMPT", "0")
+    os.environ.setdefault("GCM_INTERACTIVE", "never")
     logger = _setup_logging()
     WATCHER_LOCK.write_text(f"{os.getpid()}\n", encoding="utf-8")
     logger.info("Watcher starting in %s (PID %s)", REPO_ROOT, os.getpid())

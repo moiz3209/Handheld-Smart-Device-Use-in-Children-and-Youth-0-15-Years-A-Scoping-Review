@@ -256,7 +256,7 @@ def render_prisma_flow(repo_root: Path, metrics: dict) -> None:
         f"Records removed before screening:\nDuplicate records removed in Rayyan\n(n = {metrics['dups_removed']:,})",
         fc="#FEF2F2", ec="#B91C1C", fontsize=8.5,
     )
-    _draw_arrow(ax, 0.45, 0.84, 0.55, 0.84)
+    _draw_arrow(ax, 0.462, 0.84, 0.538, 0.84)
 
     # Screening TiAb
     tiab_screened_lbl = (
@@ -269,8 +269,8 @@ def render_prisma_flow(repo_root: Path, metrics: dict) -> None:
         f"Records excluded at Title & Abstract\n(n = {metrics['tiab_excluded']:,})",
         fc="#FEF2F2", ec="#B91C1C", fontsize=8.5,
     )
-    _draw_arrow(ax, 0.25, 0.77, 0.25, 0.69)
-    _draw_arrow(ax, 0.45, 0.63, 0.55, 0.63)
+    _draw_arrow(ax, 0.25, 0.758, 0.25, 0.702)
+    _draw_arrow(ax, 0.462, 0.63, 0.538, 0.63)
 
     # Full-Text Sought / Assessed
     _draw_box(
@@ -285,8 +285,8 @@ def render_prisma_flow(repo_root: Path, metrics: dict) -> None:
     else:
         ft_excl_text = f"Reports excluded at Full Text\n(n = {metrics['ft_excluded']:,})"
     _draw_box(ax, 0.55, 0.34, 0.40, 0.16, ft_excl_text, fc="#FEF2F2", ec="#B91C1C", fontsize=8.0)
-    _draw_arrow(ax, 0.25, 0.57, 0.25, 0.49)
-    _draw_arrow(ax, 0.45, 0.43, 0.55, 0.43)
+    _draw_arrow(ax, 0.25, 0.558, 0.25, 0.502)
+    _draw_arrow(ax, 0.462, 0.43, 0.538, 0.43)
 
     # Included
     _draw_box(
@@ -295,7 +295,7 @@ def render_prisma_flow(repo_root: Path, metrics: dict) -> None:
         f"Charted in extraction table: n = {len(metrics['chart_rows']):,}",
         fc="#ECFDF5", ec="#047857", fontsize=8.8, bold=True,
     )
-    _draw_arrow(ax, 0.25, 0.37, 0.25, 0.27)
+    _draw_arrow(ax, 0.25, 0.358, 0.25, 0.282)
 
     # Footer note
     ax.text(
