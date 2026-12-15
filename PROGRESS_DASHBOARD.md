@@ -1,6 +1,6 @@
 # Handheld Smart-Device Use in Children and Youth (0–15 Years): A Scoping Review
 
-**Last Updated:** 2026-12-15 16:02:25  
+**Last Updated:** 2026-12-15 16:10:26  
 **Validation Status:** `PASS` (Errors: 0, Warnings: 0)  
 **Governance:** PRISMA-ScR & PRISMA-trAIce Compliant (100% Human Screening & Extraction)
 
